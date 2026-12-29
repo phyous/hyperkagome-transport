@@ -29,7 +29,7 @@
 <meta name="twitter:image:alt" content="A traffic jam in a crystal. A three-dimensional network of linked gold and turquoise triangles.">
 <link rel="icon" href="mark.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/newsreader-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 <script src="crystal.js" defer></script>
 <noscript><style>.display,.hint{display:none!important}.narrative{display:block!important;max-width:650px}.chapters{padding-top:0!important}.intro,.chapter{min-height:auto!important}</style></noscript>
 </head>
@@ -54,7 +54,7 @@
    <h1 id="heading">A traffic jam<br><em>in a crystal.</em></h1>
    <p>A highway can be packed with cars and still have very few passing your exit.</p>
    <p>In a model crystal, electrons have lots of ways to move at two energies. <strong>Most are slow.</strong> We found an exact formula for how those speeds add up in a calculation of electrical current.</p>
-   <div class="actions"><a class="cta" href="#story">See what we found <svg class="ic"><use href="#down"/></svg></a><a class="link" href="paper.pdf">Paper <span>PDF</span> <svg class="ic"><use href="#ne"/></svg></a></div>
+   <div class="actions"><a class="cta" href="#story">See the story <svg class="ic"><use href="#down"/></svg></a><a class="link" href="#why-this-matters">Why this matters <svg class="ic" aria-hidden="true"><use href="#down"/></svg></a></div>
    <div class="status"><span></span>Preprint · Awaiting independent review</div>
   </section>
 
@@ -145,14 +145,15 @@
    <div class="source-links"><a href="https://github.com/phyous/hyperkagome-transport/blob/main/research/README.md">Reproduce the checks <svg class="ic"><use href="#ne"/></svg></a></div>
   </div>
  </div>
- <div class="split wrap">
-  <div class="aside"><p class="eyebrow"><span class="dash"></span> Why it matters</p><h2>A test for simulations.</h2></div>
+ <section class="split wrap" id="why-this-matters" aria-labelledby="why-heading">
+  <div class="aside"><p class="eyebrow"><span class="dash"></span> Why this matters</p><h2 id="why-heading">A test for crystal simulations.</h2></div>
   <div class="body">
-   <p class="lead">Suppose you’ve written a program to predict how electrons move through crystals. How do you know it handles very slow electrons correctly?</p>
-   <p>Try it on this model. Even as the state density keeps climbing, your transport calculation should settle near 0.007287. If it keeps climbing too, you have a reason to investigate.</p>
-   <p>To predict how well a real crystal conducts electricity, you’d also need to know which states electrons occupy and how often they scatter. We haven’t measured a material or predicted its conductivity.</p>
+   <p class="lead">A program looking for materials that conduct electricity well could be fooled by the pileup. It matters how fast the electrons can move.</p>
+   <p>Our formula gives developers a way to catch that mistake. Run the program on this model crystal. Zoom in on either of the two special energies. The number of states per unit of energy should keep climbing, while the part that accounts for speed should settle near <strong>0.007287</strong> in the paper’s units.</p>
+   <p>If both numbers keep climbing, check how the program handles slow electrons before relying on it for other crystals.</p>
+   <p class="disclosure">Real conductivity also depends on which states electrons occupy and how often they scatter. We haven’t measured a material or predicted its conductivity.</p>
   </div>
- </div>
+ </section>
 </section>
 <section id="paper" class="wrap split reading">
  <div class="aside"><p class="eyebrow"><span class="dash"></span> Research materials</p><h2>Read the work.</h2><p class="credit">Philip Youssef and GPT 6.3 Astra (AI)<br><span>Preprint · Awaiting independent review</span></p></div>

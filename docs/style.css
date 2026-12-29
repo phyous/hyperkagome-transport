@@ -289,3 +289,15 @@ h1{font-size:min(7.2vw,102px);line-height:.975}
  .cta{font-size:12px}.actions{gap:16px}
  .note{font-size:10px}
 }
+
+.actions{max-width:100%;flex-wrap:wrap;row-gap:4px}
+.actions .link{color:var(--white);white-space:nowrap}
+.actions .link:hover{color:var(--gold)}
+@media(max-width:380px),(min-width:600px) and (max-width:755px) and (orientation:landscape){
+ .actions{column-gap:12px;font-size:13px}
+ .actions .link{gap:4px}
+}
+@media(max-width:350px),(min-width:600px) and (max-width:675px) and (orientation:landscape){
+ .actions .link .ic{display:none}
+ .actions .cta{font-size:13px;padding-inline:10px;gap:4px}
+}
